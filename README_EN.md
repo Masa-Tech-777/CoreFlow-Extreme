@@ -1,10 +1,10 @@
-CoreFlow Extreme v2.7.16 for Windows 11 x64
+CoreFlow Extreme v2.7.17 for Windows 11 x64
 
 Developed in Japan for Windows 11 (x64), CoreFlow Extreme lets you choose how your CPU responds when plugged in or on battery. For example, you can keep more headroom for work at your desk and try a lower frequency cap for watching videos on battery. Settings, help buttons, confirmation dialogs and the user guide are available in Japanese and English. Monitor follows the language selected in the main app.
 
 ■ What you can adjust
 
-- Set the maximum frequency in 100 MHz steps, up to the highest permitted step within the CPU specification. Enter 0 to remove the cap.
+- Maximum frequency sets the CPU frequency cap in 100 MHz steps, up to the maximum verified in the CPU specifications database. Enter 0 to remove the cap.
 - Minimum frequency is a reference in MHz that Extreme converts to the Windows minimum processor performance percentage. For example, entering the lowest allowed value of 400 MHz gives neither a target the CPU must reach nor a floor it must stay above.
 - Boost mode controls how Windows requests performance above the base frequency under load. Choose a mode separately for plugged-in and battery use.
 
@@ -23,6 +23,12 @@ Extreme applies your settings to a copy of the selected plan. Select Keep Settin
 “Efficient” describes a policy that considers power efficiency. “Guaranteed” names a CPU performance level. Two modes can behave similarly on the same PC, and the numbers do not rank speed or power use. Use the question-mark button beside the field to read about the selected mode.
 
 
+■ What changed in v2.7.17
+
+If you browse to another power plan during the 15-second confirmation, selecting Keep Settings brings back the confirmed plan and its AC and battery values together.
+
+The public build accepts caps starting at 900 MHz in 100 MHz steps. Enter 0 for no cap. At startup, the app lists any plans that still have older values such as 2350 MHz and identifies the affected AC or battery settings. Those plans are held for review with their values preserved. Other valid plans are prepared as usual. If the last-used plan is held, the current Windows plan stays active. Select the affected plan, choose a new cap, apply it and select Keep Settings within 15 seconds.
+
 ■ What changed in v2.7.16
 
 You can set the maximum frequency in 100 MHz steps. Actual clocks and monitor readings can differ from the setting depending on the PC and measurement method.
@@ -31,11 +37,11 @@ Previously saved values such as 2350 MHz still appear in the input fields. To ap
 
 ■ What changed in v2.7.15
 
-Monitor displays the Windows Actual Frequency counter and requires no additional driver for clock readings. CPU temperature readings require PawnIO, created by namazso. On the tested dynabook S73/FR, differences of about 31–86 MHz from Task Manager were observed at idle. Update timing and sampling intervals may affect displayed values. HWiNFO uses different measurement methods and may show substantially different values. Hardware verification on AMD and mixed P-core/E-core CPUs has not been performed.
+Monitor displays the Windows Actual Frequency counter and needs no additional driver for clock readings. On the tested dynabook S73/FR, differences of about 31–86 MHz from Task Manager were observed at idle. Update timing and sampling intervals can produce differences. HWiNFO uses different measurement methods and can show substantially different values. Hardware verification on AMD and mixed P-core/E-core CPUs has not been performed.
 
 ■ What changed in v2.7.14
 
-Live clock readings in Monitor are currently under review.
+Monitor displays the Windows Actual Frequency counter and needs no additional driver for clock readings. On the tested dynabook S73/FR, differences of about 31–86 MHz from Task Manager were observed at idle. Update timing and sampling intervals can produce differences. HWiNFO uses different measurement methods and can show substantially different values. Hardware verification on AMD and mixed P-core/E-core CPUs has not been performed.
 
 ■ What changed in v2.7.13
 
@@ -86,9 +92,7 @@ For example, Monitor can show CPU Package at 60°C while HWiNFO shows a maximum 
 
 Monitor samples temperature roughly once a second. The two applications read at different times and can catch different peaks. To compare minimum, maximum and average readings, reset both sets of statistics at about the same time and observe the same workload for the same duration. Monitor averages valid samples. Pauses and missing readings contribute no samples. To investigate a brief event, start HWiNFO CSV logging beforehand and note the time it happens.
 
-Monitor displays the Windows Actual Frequency counter and requires no additional driver for clock readings. CPU temperature readings require PawnIO, created by namazso. On the tested dynabook S73/FR, differences of about 31–86 MHz from Task Manager were observed at idle. Update timing and sampling intervals may affect displayed values. HWiNFO uses different measurement methods and may show substantially different values. Hardware verification on AMD and mixed P-core/E-core CPUs has not been performed.
-
-HWiNFO’s Core Clock samples the core at a point in time. Effective Clock averages over the polling interval, including time the core was idle. Choose the metric you want to compare and use the same workload and period.
+Monitor displays the Windows Actual Frequency counter and needs no additional driver for clock readings. On the tested dynabook S73/FR, differences of about 31–86 MHz from Task Manager were observed at idle. Update timing and sampling intervals can produce differences. HWiNFO uses different measurement methods and can show substantially different values. Hardware verification on AMD and mixed P-core/E-core CPUs has not been performed. HWiNFO’s Core Clock samples the core at a point in time. Effective Clock averages over the polling interval, including time the core was idle. Choose the metric you want to compare and use the same workload and period.
 
 Display CPU temperature for the first time
 
