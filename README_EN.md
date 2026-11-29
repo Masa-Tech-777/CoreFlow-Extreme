@@ -1,10 +1,10 @@
-CoreFlow Extreme v2.7.15 for Windows 11 x64
+CoreFlow Extreme v2.7.16 for Windows 11 x64
 
 Developed in Japan for Windows 11 (x64), CoreFlow Extreme lets you choose how your CPU responds when plugged in or on battery. For example, you can keep more headroom for work at your desk and try a lower frequency cap for watching videos on battery. Settings, help buttons, confirmation dialogs and the user guide are available in Japanese and English. Monitor follows the language selected in the main app.
 
 ■ What you can adjust
 
-- Maximum frequency sets the CPU frequency cap, up to the maximum verified in the CPU specifications database. Enter 0 to remove the cap.
+- Set the maximum frequency in 100 MHz steps, up to the highest permitted step within the CPU specification. Enter 0 to remove the cap.
 - Minimum frequency is a reference in MHz that Extreme converts to the Windows minimum processor performance percentage. For example, entering the lowest allowed value of 400 MHz gives neither a target the CPU must reach nor a floor it must stay above.
 - Boost mode controls how Windows requests performance above the base frequency under load. Choose a mode separately for plugged-in and battery use.
 
@@ -22,7 +22,12 @@ Extreme applies your settings to a copy of the selected plan. Select Keep Settin
 
 “Efficient” describes a policy that considers power efficiency. “Guaranteed” names a CPU performance level. Two modes can behave similarly on the same PC, and the numbers do not rank speed or power use. Use the question-mark button beside the field to read about the selected mode.
 
-You can set the maximum frequency in 10 MHz steps. On the test PC, Task Manager visibly followed the settings tested in 100 MHz steps. In the same tests, HWiNFO sometimes displayed a value about 10–20 MHz below the setting.
+
+■ What changed in v2.7.16
+
+You can set the maximum frequency in 100 MHz steps. Actual clocks and monitor readings can differ from the setting depending on the PC and measurement method.
+
+Previously saved values such as 2350 MHz still appear in the input fields. To apply settings, choose a value in 100 MHz steps, such as 2300 MHz, and select Keep Settings during the 15-second confirmation.
 
 ■ What changed in v2.7.15
 
