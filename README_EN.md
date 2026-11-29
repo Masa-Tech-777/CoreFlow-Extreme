@@ -1,5 +1,4 @@
-CoreFlow Extreme v2.7.13 for Windows 11 x64
-
+CoreFlow Extreme v2.7.14 for Windows 11 x64
 
 Developed in Japan for Windows 11 (x64), CoreFlow Extreme lets you choose how your CPU responds when plugged in or on battery. For example, you can keep more headroom for work at your desk and try a lower frequency cap for watching videos on battery. Settings, help buttons, confirmation dialogs and the user guide are available in Japanese and English. Monitor follows the language selected in the main app.
 
@@ -22,6 +21,12 @@ Extreme applies your settings to a copy of the selected plan. Select Keep Settin
 - 6 Efficient Aggressive at Guaranteed requests the highest possible performance in the range above the CPU’s guaranteed performance level.
 
 “Efficient” describes a policy that considers power efficiency. “Guaranteed” names a CPU performance level. Two modes can behave similarly on the same PC, and the numbers do not rank speed or power use. Use the question-mark button beside the field to read about the selected mode.
+
+You can set the maximum frequency in 10 MHz steps. On the test PC, Task Manager visibly followed the settings tested in 100 MHz steps. In the same tests, HWiNFO sometimes displayed a value about 10–20 MHz below the setting.
+
+■ What changed in v2.7.14
+
+Live clock readings in Monitor are currently under review.
 
 ■ What changed in v2.7.13
 
@@ -72,13 +77,13 @@ For example, Monitor can show CPU Package at 60°C while HWiNFO shows a maximum 
 
 Monitor samples temperature roughly once a second. The two applications read at different times and can catch different peaks. To compare minimum, maximum and average readings, reset both sets of statistics at about the same time and observe the same workload for the same duration. Monitor averages valid samples. Pauses and missing readings contribute no samples. To investigate a brief event, start HWiNFO CSV logging beforehand and note the time it happens.
 
-Monitor estimates observed clock speed over an interval using Windows counters. HWiNFO’s Core Clock samples the core at a point in time. Effective Clock averages over the polling interval, including time the core was idle. Choose the metric you want to compare and use the same workload and period.
+Live clock readings in Monitor are currently under review. HWiNFO’s Core Clock samples the core at a point in time. Effective Clock averages over the polling interval, including time the core was idle. Choose the metric you want to compare and use the same workload and period.
 
 Display CPU temperature for the first time
 
 If Monitor shows a setup prompt in the temperature panel, select View PawnIO setup steps.
 
-To display CPU temperature, Extreme uses the PawnIO driver created by namazso. Install it from the author’s official website if you want temperature readings. Frequency settings, CPU usage and Monitor’s observed clock are available without PawnIO.
+To display CPU temperature, Extreme uses the PawnIO driver created by namazso. Install it from the author’s official website if you want temperature readings. Frequency settings and CPU usage are available without PawnIO.
 
 1. Select Open PawnIO website. On the official site, choose Download Now to get the signed Official edition.
 2. Run the installer and select the monitor icon with a downward arrow in the lower-left corner. Read the notice and select OK.
@@ -89,4 +94,4 @@ If temperature is still unavailable, check the status in Temperature details. Fo
 
 Tested hardware and what to check on your PC
 
-CPU temperature display has been verified on a dynabook S73/FR with a Core i7-10510U, Windows 11 x64 and PawnIO installed. Equivalent readings and power-control behavior on Ryzen and hybrid P/E-core machines still need hardware verification. If the CPU database cannot establish an upper limit, Extreme cannot apply a nonzero frequency cap. Application also stops if Windows cannot read the required power settings. Extra processor efficiency-class settings are used only when readable. Windows power mode, manufacturer thermal and power limits, and workload all affect observed clocks and fan noise. Monitor's clock estimate requires a known base clock and working Windows counters. Use the 60-minute trial to check temperature display, apply a setting and restore your original plan on your own PC.
+CPU temperature display has been verified on a dynabook S73/FR with a Core i7-10510U, Windows 11 x64 and PawnIO installed. Equivalent readings and power-control behavior on Ryzen and hybrid P/E-core machines still need hardware verification. If the CPU database cannot establish an upper limit, Extreme cannot apply a nonzero frequency cap. Application also stops if Windows cannot read the required power settings. Extra processor efficiency-class settings are used only when readable. Windows power mode, manufacturer thermal and power limits, and workload all affect observed clocks and fan noise. Use the 60-minute trial to check temperature display, apply a setting and restore your original plan on your own PC.
