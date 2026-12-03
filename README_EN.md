@@ -22,6 +22,9 @@ Extreme applies your settings to a copy of the selected plan. Select Keep Settin
 
 “Efficient” describes a policy that considers power efficiency. “Guaranteed” names a CPU performance level. Two modes can behave similarly on the same PC, and the numbers do not rank speed or power use. Use the question-mark button beside the field to read about the selected mode.
 
+■ What changed in v2.7.18
+
+bug fix
 
 ■ What changed in v2.7.17
 
