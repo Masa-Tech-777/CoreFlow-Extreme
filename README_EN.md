@@ -1,4 +1,4 @@
-CoreFlow Extreme v2.7.17 for Windows 11 x64
+CoreFlow Extreme v2.7.18 for Windows 11 x64
 
 Developed in Japan for Windows 11 (x64), CoreFlow Extreme lets you choose how your CPU responds when plugged in or on battery. For example, you can keep more headroom for work at your desk and try a lower frequency cap for watching videos on battery. Settings, help buttons, confirmation dialogs and the user guide are available in Japanese and English. Monitor follows the language selected in the main app.
 
