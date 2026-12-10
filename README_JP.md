@@ -85,7 +85,7 @@ CPU温度を表示するには、Monitorの温度欄にある［PawnIOの導入�
 無料体験は初回起動から5日間（120時間）です。アプリを終了している間も期限は進みます。旧版から更新した場合は、この5日間体験版を初めて起動した時点から一度だけ利用できます。期限に達するとExtremeの制御を終了し、元の電源プランへの復元を行います。期限後もBOOTHへの案内とライセンスキーの登録を利用できます。
 
 [BOOTHの購入ページ](https://masatech.booth.pm/)
-サポートやAstraシリーズのライセンス再発行については、masatech.dev.apps@gmail.com へご連絡ください。
+サポートやCoreFlowシリーズのライセンス再発行については、masatech.dev.apps@gmail.com へご連絡ください。
 
 開発　MasaTech / イタチ・Spica・Mahiru
 [開発ブログ](https://masatech.hatenablog.jp/)
