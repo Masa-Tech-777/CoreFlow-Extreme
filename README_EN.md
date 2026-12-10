@@ -1,7 +1,5 @@
 # CoreFlow Extreme
 
-[日本語版 README](README.md)
-
 CoreFlow Extreme is a CPU tuning application for Windows 11 (x64), developed in Japan.
 
 You can save separate maximum CPU frequency limits, reference values for minimum CPU frequency, and boost modes for different situations, such as working with your laptop plugged in or watching videos on battery power.
