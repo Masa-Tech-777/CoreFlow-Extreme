@@ -2,85 +2,192 @@
 
 [日本語版 README](README.md)
 
-**v2.7.19**
+CoreFlow Extreme is a CPU tuning application for Windows 11 (x64), developed in Japan.
 
-Developed in Japan for Windows 11 (x64), CoreFlow Extreme lets you choose how your CPU responds when plugged in or on battery. For example, you can keep more headroom for work at your desk and try a lower frequency cap for watching videos on battery. Settings, help buttons, confirmation dialogs and the user guide are available in Japanese and English. Monitor follows the language selected in the main app.
+You can save separate maximum CPU frequency limits, reference values for minimum CPU frequency, and boost modes for different situations, such as working with your laptop plugged in or watching videos on battery power.
 
-**Free for five days (120 hours) from first launch.** When the trial expires, Extreme stops CPU control and restores the original power plan. Purchase information and license registration remain available.
+Setting names, descriptions accessible through the adjacent [?] buttons, confirmation screens, and the user guide are available in Japanese. Switching the main application to English also switches Monitor to English.
 
-## Changes in v2.7.19
+**Free 5-day (120-hour) trial from the first launch.** When the trial expires, CPU control ends, and the original power plan is restored. Purchase information and license registration remain accessible after the trial expires.
 
-The free trial now lasts five days from first launch. The deadline stays in effect while the app is closed.
+**CoreFlow Extreme is designed to bridge the gap between the advertised specifications and real-world performance of thin laptops through CPU frequency control.**
 
-## Features
+- For example, many thin laptops can briefly boost to 3.6 GHz but are subsequently throttled by thermal and power limits, resulting in effective performance closer to 2.5 GHz.
+- The idea behind CoreFlow Extreme is to make CPU frequency and turbo boost behavior readily adjustable through a GUI, allowing users to aim for stable processing performance at a frequency such as 3.2 GHz.
+- Even the developer's own dynabook laptop, equipped with an Intel Core i7-10510U and originally priced in the ¥200,000 range, was found to reach 100°C while delivering only around half of its potential performance.
 
-- Set the maximum CPU frequency (MHz), minimum performance target, and boost mode independently for AC and battery power.
-- Apply changes to a copy of the selected Windows power plan, preserving the original plan’s CPU settings.
-- Confirm the changes within 15 seconds to keep them. If the timer expires, the app restores the previous state.
-- Use the included Monitor to check CPU usage, frequency settings, and current control status. See the Monitor section below to enable temperature readings.
+## Key Features
 
-## Getting started
+- Independently configure the maximum frequency (MHz), reference minimum frequency, and boost mode for AC power and battery operation.
+- Apply settings to a duplicate of the selected Windows power plan. This allows you to experiment without modifying the CPU settings of the original power plan.
+- After applying settings, click [Keep These Settings] within 15 seconds to confirm them. If the confirmation period expires, the previous state is restored.
+- The included Monitor displays observed CPU clock speeds, CPU usage, configured upper and lower limits, and the current control status. If you would like to monitor CPU temperatures, please refer to the "Monitor and Diagnostic Logs" section below.
 
-1. Extract the entire distribution ZIP. If an older version is running, use **Exit and Restore** to close it first.
-2. Run `CoreFlow_Extreme.exe` and approve the Windows administrator prompt. Keep the `LiveMonitor` folder next to the executable.
-3. Choose a power plan, review the AC and battery settings, and click **Apply Settings**. Start with small changes to the maximum frequency so you can see their effect.
-4. Choose the option to keep the settings if they work for you. To exit the app and return to a regular power plan, right-click its notification area icon and choose **Exit and Restore**. Closing the window with **×** keeps the app and its controls running in the notification area.
+## Getting Started
 
-## Understanding clock readings
+1. Extract the entire contents of the distributed ZIP archive, preserving its folder structure. If an older version is running, close it first using [Exit and Restore].
+2. Launch CoreFlow_Extreme.exe and approve the Windows administrator permission prompt. Keep the LiveMonitor folder in the same directory as the main application.
+3. Select the power plan you want to configure, review the AC and battery settings, and click [Apply Settings]. When getting started, adjusting only the maximum frequency in small increments makes it easier to observe the changes.
+4. If everything works as expected, click [Keep These Settings]. To completely exit the application and return to your normal power plan, right-click the notification area icon and select [Exit and Restore]. Closing the window using the [X] button in the upper-right corner minimizes the application to the notification area, where CPU control continues.
 
-Set the maximum frequency in 100 MHz steps, or enter 0 MHz to remove the cap. Minimum frequency entries start at 400 MHz and use 10 MHz steps. Choose from seven Windows boost modes (0–6). When the app verifies the CPU maximum in its specification database, the highest 100 MHz step at or below it becomes the input ceiling. The lowest selectable nonzero cap is 900 MHz.
+## Understanding Frequency Settings
 
-Confirmed settings are saved per original power plan. Selecting a regular plan in Windows pauses Extreme’s control. Apply settings from the app to resume control.
+The maximum frequency limit can be set from 900 MHz in 100 MHz increments. Setting it to 0 MHz removes the configured upper limit.
 
-The maximum frequency is a limit requested through Windows. The app converts the minimum frequency you enter to a Windows minimum processor performance percentage. Actual clock speeds and the effects of your settings depend on your CPU, workload, and the PC manufacturer’s controls. At launch, a notice lists plans that still have caps saved in the older step size and shows the affected AC or battery values. Previously saved values such as 2350 MHz still appear in the input fields. To apply settings, choose a value in 100 MHz steps, such as 2300 MHz, and select Keep Settings during the 15-second confirmation. Monitor displays the Windows Actual Frequency counter and needs no additional driver for clock readings. On the tested dynabook S73/FR, differences of about 31–86 MHz from Task Manager were observed at idle. Update timing and sampling intervals can produce differences. HWiNFO uses different measurement methods and can show substantially different values. Hardware verification on AMD and mixed P-core/E-core CPUs has not been performed. See `User_Guide_EN.txt` in the distribution ZIP for details.
+The minimum frequency can be entered from 400 MHz in 10 MHz increments.
 
-## Using a frequency cap with boost enabled
+You can select from seven Windows boost modes (0–6).
 
-Suppose your CPU has a rated maximum of 4.9 GHz. On a compatible PC, you can request a 3800 MHz cap and leave boost enabled. Windows and the CPU still respond to the workload. For everyday tasks such as watching videos or editing documents, start with a lower cap and raise it gradually if you notice longer waits. This helps you compare responsiveness and fan noise. You can save separate settings for AC and battery power.
+If the CPU specification database provides a verified maximum frequency, the highest selectable value is the largest 100 MHz increment that does not exceed the CPU's specified maximum frequency.
 
-A 3800 MHz cap does not lock the CPU to that speed or guarantee that every instantaneous reading stays below it. Likewise, entering 400 MHz as the minimum does not guarantee that the CPU will reach 400 MHz or stay above it.
+Confirmed settings are saved separately for each original power plan. Selecting a normal power plan in Windows stops Extreme's CPU control. Control can be resumed by applying the settings again from the main application.
 
-## Choosing a boost mode
+The maximum frequency is an upper limit requested through Windows. The minimum frequency input is used to calculate the Windows minimum processor performance setting (%).
+
+Actual clock speeds and the effects of these settings vary depending on the CPU, workload, PC manufacturer's control mechanisms, and other factors.
+
+If a maximum frequency value saved using an older version's frequency increments is detected at startup, the application displays the affected power plan name and its AC and DC values.
+
+Previously saved values, such as 2350 MHz, remain visible in the input fields. To apply the settings, select a valid value in 100 MHz increments, such as 2300 MHz, and confirm it through the 15-second safety confirmation screen.
+
+Monitor obtains its clock speed readings from Windows Actual Frequency. No additional driver is required for clock speed monitoring.
+
+During testing on a dynabook S73/FR, visual comparisons at idle showed differences of approximately 31–86 MHz between Monitor and Windows Task Manager. Differences may occur due to update timing, sampling intervals, and other factors.
+
+HWiNFO uses a different measurement method, so its readings may differ considerably.
+
+Testing on physical hardware with AMD processors or hybrid CPUs featuring both P-cores and E-cores has not been conducted.
+
+For more information, please refer to "使い方_JP.txt" in the distributed ZIP archive.
+
+## Using Maximum Frequency and Boost Together
+
+For example, if a CPU has an advertised maximum frequency of 4.9 GHz, setting the maximum frequency limit to 3800 MHz while keeping boost enabled allows Windows and the CPU to respond to workloads based on those settings in supported environments.
+
+For video playback or document editing, try starting with a lower maximum frequency limit. If processing delays become noticeable, gradually increase the limit. This makes it easier to compare changes in performance and fan noise.
+
+Separate values can be saved for AC power and battery operation.
+
+The maximum frequency limit does not lock the CPU at 3800 MHz. There is no guarantee that all observed clock speeds, including momentary readings, will always remain within the specified limit.
+
+Similarly, setting the minimum frequency to 400 MHz does not guarantee that the actual CPU frequency will drop to 400 MHz or remain at or above 400 MHz.
+
+## Choosing a Boost Mode
 
 | Value | Mode | Behavior |
 |---|---|---|
-| 0 | Disabled | Disables boost. |
-| 1 | Enabled | Uses standard Windows boost behavior. |
-| 2 | Aggressive | Requests higher performance more readily. |
-| 3 | Efficient Enabled | Asks Windows to weigh the performance gain against the power needed to deliver it. |
-| 4 | Efficient Aggressive | Requests higher performance more readily while considering efficiency. |
-| 5 | Aggressive at Guaranteed | Uses the guaranteed performance level as the reference for aggressive requests. |
-| 6 | Efficient Aggressive at Guaranteed | Uses the guaranteed performance level as the reference while considering efficiency. |
+| 0 | Disabled | Disables CPU boost. |
+| 1 | Enabled (Standard) | Uses standard Windows boost behavior. |
+| 2 | Aggressive | Requests higher performance more aggressively. |
+| 3 | Efficient Enabled | Uses boost while considering the balance between the performance required for a task and the power consumed to achieve it. |
+| 4 | Efficient Aggressive | Requests higher performance aggressively while also considering power efficiency. |
+| 5 | Aggressive at Guaranteed | Aggressively requests performance based on the guaranteed performance level. |
+| 6 | Efficient Aggressive at Guaranteed | Requests performance based on the guaranteed performance level while also considering power efficiency. |
 
-The actual response depends on the CPU and firmware. Start by adjusting the cap with your current boost mode so you can see the effect of the cap on its own.
+Actual behavior varies depending on the CPU and firmware.
 
-## How input corrections work
+When getting started, it is recommended to leave the current boost mode unchanged and adjust only the maximum frequency limit. This makes it easier to evaluate the effects of each setting separately.
 
-When the CPU model matches the built-in database, Extreme displays the rated base and maximum frequencies. An entry above the verified maximum is corrected to that maximum. Blank entries, minimum values below 400 MHz, and maximum values from 1 to 800 MHz are corrected to 1400 MHz. The app also redirects 2500 MHz to 2400 MHz based on earlier testing. If a correction message appears, review the values and select Apply again. When the maximum is nonzero, the minimum must be lower than the maximum.
+## Input Validation and Automatic Corrections
 
-## Exiting, restoring, and keeping settings
+If the CPU model matches an entry in the built-in database, its advertised base and maximum frequencies are displayed.
 
-Exit and restore returns Windows to a regular plan and removes Extreme’s dedicated plans. Confirmed settings and license registration are saved. Open Extreme manually. Saved settings appear in the input fields. To start control, select Apply, then select Keep Settings within 15 seconds. After an unexpected exit, Extreme prioritizes restoring the original power plan. Full Reset also clears the license registration and saved settings.
+If an entered value exceeds the verified upper limit, the input field is automatically corrected to that limit.
 
-## Monitor and diagnostic logs
+Blank fields, minimum frequency values below 400 MHz, and maximum frequency values between 1 and 800 MHz are corrected to 1400 MHz.
 
-To show CPU temperature, open the PawnIO installation guide in Monitor’s temperature area. It links to the official site for PawnIO, developed by namazso. In PawnIO Setup, choose the computer and down-arrow icon at the lower left. Read the notice and select OK, then select OK again when installation succeeds. Close Setup, close Monitor, and reopen it from the main app. Temperature availability depends on your PC’s sensors. 
+As a workaround based on testing on physical hardware, 2500 MHz is corrected to 2400 MHz.
 
-For per-core temperatures and effective clocks, choose **Launch HWiNFO** in Monitor for information about HWiNFO, developed by Martin Malík (REALiX). Under Help in the main app you can select its installed executable. Compare current readings from the same sensor. Different sampling intervals and statistics reset times can produce different minimum, maximum and average values.
+If a correction notification appears, review the values and click [Apply Settings] again.
 
-If you report an issue, include the diagnostic logs from the main app and Monitor, the time it happened, the selected power plan, and whether the PC was plugged in or running on battery.
+When the maximum frequency is set to a value other than 0, the minimum frequency must be lower than the maximum frequency.
 
-## Package contents and license registration
+## Exiting, Restoring, and Saving Settings
 
-The ZIP includes the main app, the `LiveMonitor` folder, Japanese and English user guides, file checksums, and third-party notices and license information. After purchase, open the license registration screen to find your Machine ID and follow the instructions for providing it with your order information. Version 2.7.3 and later uses signed keys beginning with `CFX2-`. Contact support to request a replacement if you have an older key.
+Selecting [Exit and Restore] returns Windows to its normal power plan and removes the dedicated power plan created by Extreme.
 
-## Trial Version and Support
+Confirmed settings and license registration information are retained.
 
-The free trial lasts five days (120 hours) from first launch, including time when Extreme is closed. If you upgrade from an older version, the new trial starts once when you first open the five-day trial version. At expiration, Extreme ends CPU control and restores the original power plan. You can still open BOOTH and register your license key.
+Extreme is launched manually. Previously saved settings are displayed in the input fields.
 
-[Purchase on BOOTH](https://masatech.booth.pm/)
-For support or to request a license reissue for the Astra series, please contact masatech.dev.apps@gmail.com.
+To begin CPU control, click [Apply Settings] and select [Keep These Settings] within 15 seconds.
 
-Developed by MasaTech / Itachi, Spica, and Mahiru
-[Developer blog](https://masatech.hatenablog.jp/)
-[MasaTech on BOOTH](https://masatech.booth.pm/)
+Following an unexpected termination, restoring the original power plan takes priority.
+
+Selecting [Full Reset] also removes the registered license and saved settings.
+
+## Monitor and Diagnostic Logs
+
+### Displaying CPU Temperatures
+
+To display CPU temperatures, click [View PawnIO Installation Instructions] in Monitor's temperature section and obtain PawnIO, developed by namazso, from its official website.
+
+1. In the PawnIO setup window, click the computer icon with a downward arrow in the lower-left corner.
+2. Read the instructions and click [OK].
+3. When the installation success message appears, click [OK] again.
+4. Close the setup window and then close Monitor.
+5. Reopen Monitor by clicking [Show Monitor] in the main application.
+
+Temperature monitoring availability depends on the sensors installed in your PC.
+
+### Using HWiNFO
+
+If you would like to examine individual core temperatures and effective clock speeds in greater detail, click [Launch HWiNFO] in the upper-right corner of Monitor to access information about HWiNFO, developed by Martin Malík (REALiX).
+
+You can specify the installed HWiNFO executable through [Help] in the main application.
+
+When comparing temperatures, compare the current readings from the same sensor.
+
+Differences in sampling intervals or the times at which statistics were reset may result in different maximum, minimum, and average readings.
+
+### Reporting Issues
+
+When reporting an issue, please provide the diagnostic log saved through [Save Diagnostic Log...] in the main application, along with Monitor's diagnostic log.
+
+Please also include the following information:
+
+- The date and time the issue occurred
+- The active power plan
+- Whether the PC was running on AC power or battery power
+
+## ZIP Archive Contents and License Registration
+
+The distributed ZIP archive includes:
+
+- The main application
+- LiveMonitor
+- Japanese and English user guides
+- A list of file hashes
+- Third-party software notices and license documentation
+
+After purchasing the application, check the Machine ID displayed on the license registration screen and follow the provided instructions using your order information.
+
+Starting with v2.7.3, CoreFlow Extreme uses digitally signed license keys beginning with CFX2-.
+
+If you have an older license key, please contact support to request a replacement.
+
+## Free Trial and Support
+
+The free trial lasts for 5 days (120 hours) from the first launch.
+
+The trial period continues to elapse even while the application is closed.
+
+If you are upgrading from an older version, you can use this new 5-day trial once, starting from the first launch of the version that includes the new trial system.
+
+When the trial expires, Extreme stops CPU control and restores the original power plan.
+
+Access to the BOOTH purchase page and license key registration remains available after the trial expires.
+
+**Purchase on BOOTH**
+
+For technical support or license reissues for the CoreFlow series, please contact:
+
+masatech.dev.apps@gmail.com
+
+**Development**
+
+MasaTech / Itachi, Spica, Mahiru
+
+Development Blog
+
+BOOTH – MasaTech
