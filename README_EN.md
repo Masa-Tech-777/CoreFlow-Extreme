@@ -188,6 +188,6 @@ masatech.dev.apps@gmail.com
 
 MasaTech / Itachi, Spica, Mahiru
 
-Development Blog
+Development Blog https://masatech.hatenablog.jp/
 
-BOOTH – MasaTech
+BOOTH – MasaTech https://masatech.booth.pm/items/8795968
