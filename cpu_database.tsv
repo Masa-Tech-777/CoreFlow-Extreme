@@ -599,3 +599,224 @@ Intel	ULTRA 7 270K PLUS	3700	5500	https://www.intel.com/content/www/us/en/suppor
 Intel	ULTRA 9 285	2500	5600	https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html	2026-11-23	1
 Intel	ULTRA 9 285T	1400	5400	https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html	2026-11-23	1
 Intel	ULTRA 7 260K	3900	5400	https://www.intel.com/content/www/us/en/products/sku/245690/intel-core-ultra-7-processor-260k-30m-cache-up-to-5-40-ghz/specifications.html	2026-11-23	1
+AMD	1200	3100	3400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-3-1200.html	2026-12-21	1
+AMD	1300X	3500	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-3-1300x.html	2026-12-21	1
+AMD	1400	3200	3400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-5-1400.html	2026-12-21	1
+AMD	1500X	3500	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-5-1500x.html	2026-12-21	1
+AMD	1600	3200	3600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-5-1600.html	2026-12-21	1
+AMD	1600X	3600	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-5-1600x.html	2026-12-21	1
+AMD	1700	3000	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-7-1700.html	2026-12-21	1
+AMD	1700X	3400	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-7-1700x.html	2026-12-21	1
+AMD	1800X	3600	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-7-1800x.html	2026-12-21	1
+AMD	2200G	3500	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-3-2200g.html	2026-12-21	1
+AMD	2200GE	3200	3600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-3-2200ge.html	2026-12-21	1
+AMD	2200U	2500	3400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-3-2200u.html	2026-12-21	1
+AMD	2300U	2000	3400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-3-2300u.html	2026-12-21	1
+AMD	2300X	3500	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-3-2300x.html	2026-12-21	1
+AMD	2400G	3600	3900	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-5-2400g.html	2026-12-21	1
+AMD	2400GE	3200	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-5-2400ge.html	2026-12-21	1
+AMD	2500U	2000	3600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-5-2500u.html	2026-12-21	1
+AMD	2500X	3600	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	2600	3400	3900	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-5-2600.html	2026-12-21	1
+AMD	2600E	3100	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	2600H	3200	3600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-5-2600h.html	2026-12-21	1
+AMD	2600X	3600	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-5-2600x.html	2026-12-21	1
+AMD	2700	3200	4100	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-7-2700.html	2026-12-21	1
+AMD	2700E	2800	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	2700U	2200	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-7-2700u.html	2026-12-21	1
+AMD	2700X	3700	4300	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-7-2700x.html	2026-12-21	1
+AMD	2800H	3300	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-2000-series/amd-ryzen-7-2800h.html	2026-12-21	1
+AMD	3100	3600	3900	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-3-3100.html	2026-12-21	1
+AMD	3100U	1900	3200	https://www.amd.com/en/products/processors/laptop/ryzen/3000-series/amd-ryzen-3-3100u.html	2026-12-21	1
+AMD	3200G	3600	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-3-3200g.html	2026-12-21	1
+AMD	3200GE	3300	3800	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3200U	2600	3500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-3-3200u.html	2026-12-21	1
+AMD	3250C	2600	3500	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3250U	2600	3500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-3-3250u.html	2026-12-21	1
+AMD	3300U	2100	3500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-3-3300u.html	2026-12-21	1
+AMD	3300X	3800	4300	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-3-3300x.html	2026-12-21	1
+AMD	3350U	2100	3500	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3400G	3700	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3400g.html	2026-12-21	1
+AMD	3400GE	3300	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3450U	2100	3500	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3500	3600	4100	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3500C	2100	3700	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3500U	2100	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3500u.html	2026-12-21	1
+AMD	3501U	2100	3700	https://www.amd.com/en/products/processors/laptop/ryzen/3000-series/amd-ryzen-5-3501u.html	2026-12-21	1
+AMD	3550H	2100	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3550h.html	2026-12-21	1
+AMD	3580U	2100	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3580u-microsoft-surface-edition.html	2026-12-21	1
+AMD	3600	3600	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3600.html	2026-12-21	1
+AMD	3600X	3800	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3600x.html	2026-12-21	1
+AMD	3600XT	3800	4500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3600xt.html	2026-12-21	1
+AMD	3700C	2300	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3700U	2300	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3700u.html	2026-12-21	1
+AMD	3700X	3600	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3700x.html	2026-12-21	1
+AMD	3750H	2300	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3750h.html	2026-12-21	1
+AMD	3780U	2300	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3780u-microsoft-surface-edition.html	2026-12-21	1
+AMD	3800X	3900	4500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3800x.html	2026-12-21	1
+AMD	3800XT	3900	4700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3800xt.html	2026-12-21	1
+AMD	3900	3100	4300	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	3900X	3800	4600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-9-3900x.html	2026-12-21	1
+AMD	3900XT	3800	4700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-9-3900xt.html	2026-12-21	1
+AMD	3950X	3500	4700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-9-3950x.html	2026-12-21	1
+AMD	4300G	3800	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-3-4300g.html	2026-12-21	1
+AMD	4300GE	3500	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-3-4300ge.html	2026-12-21	1
+AMD	4600GE	3300	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4600ge.html	2026-12-21	1
+AMD	4680U	2200	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4680u-microsoft-surface-edition.html	2026-12-21	1
+AMD	4700G	3600	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4700g.html	2026-12-21	1
+AMD	4700GE	3100	4300	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4700ge.html	2026-12-21	1
+AMD	4700LE	3600	4200	https://www.amd.com/en/products/processors/desktops/ryzen/4000-series/amd-ryzen-7-4700le.html	2026-12-21	1
+AMD	4980U	2000	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4980u-microsoft-surface-edition.html	2026-12-21	1
+AMD	5300G	4000	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5300g.html	2026-12-21	1
+AMD	5300GE	3600	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5300ge.html	2026-12-21	1
+AMD	5305G	4000	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5305g.html	2026-12-21	1
+AMD	5305GE	3600	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5305ge.html	2026-12-21	1
+AMD	5605G	3900	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5605g.html	2026-12-21	1
+AMD	5605GE	3400	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5605ge.html	2026-12-21	1
+AMD	5705G	3800	4600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5705g.html	2026-12-21	1
+AMD	5705GE	3200	4600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5705ge.html	2026-12-21	1
+AMD	5800	3400	4600	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	5900	3000	4700	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	7525U	2800	3800	https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7525u.html	2026-12-21	1
+AMD	8295GE	3400	4800	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-3-8295ge.html	2026-12-21	1
+AMD	8305G	3400	4900	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-3-8305g.html	2026-12-21	1
+AMD	8305GE	3500	4900	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-3-8305ge.html	2026-12-21	1
+AMD	8395F	4100	4600	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8395f.html	2026-12-21	1
+AMD	8495G	3400	4900	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8495g.html	2026-12-21	1
+AMD	8495GE	3300	4900	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8495ge.html	2026-12-21	1
+AMD	8505G	3500	5000	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8505g.html	2026-12-21	1
+AMD	8505GE	3400	5000	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8505ge.html	2026-12-21	1
+AMD	8595G	4200	4900	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8595g.html	2026-12-21	1
+AMD	8605G	4300	5000	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8605g.html	2026-12-21	1
+AMD	8695F	4000	4900	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8695f.html	2026-12-21	1
+AMD	8695G	4100	5000	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8695g.html	2026-12-21	1
+AMD	8705G	4200	5100	https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8705g.html	2026-12-21	1
+AMD	PRO 1200	3100	3400	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 1300	3500	3700	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 1500	3500	3700	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 1600	3200	3600	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 1700	3000	3700	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 1700X	3400	3800	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 2200G	3500	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-3-pro-2200g.html	2026-12-21	1
+AMD	PRO 2200GE	3200	3600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-3-pro-2200ge.html	2026-12-21	1
+AMD	PRO 2300U	2000	3400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-3-pro-2300u.html	2026-12-21	1
+AMD	PRO 2400G	3600	3900	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-5-pro-2400g.html	2026-12-21	1
+AMD	PRO 2400GE	3200	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-5-pro-2400ge.html	2026-12-21	1
+AMD	PRO 2500U	2000	3600	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-5-pro-2500u.html	2026-12-21	1
+AMD	PRO 2600	3400	3900	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 2700	3200	4100	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 2700U	2200	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-2000-series/amd-ryzen-7-pro-2700u.html	2026-12-21	1
+AMD	PRO 2700X	3600	4100	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 3200G	3600	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-3-pro-3200g.html	2026-12-21	1
+AMD	PRO 3200GE	3300	3800	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-3-pro-3200ge.html	2026-12-21	1
+AMD	PRO 3300U	2100	3500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-3-pro-3300u.html	2026-12-21	1
+AMD	PRO 3350G	3600	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-5-pro-3350g.html	2026-12-21	1
+AMD	PRO 3350GE	3300	3900	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 3400G	3700	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-5-pro-3400g.html	2026-12-21	1
+AMD	PRO 3400GE	3300	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-5-pro-3400ge.html	2026-12-21	1
+AMD	PRO 3500U	2100	3700	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-5-pro-3500u.html	2026-12-21	1
+AMD	PRO 3600	3600	4200	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 3700	3600	4400	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 3700U	2300	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-3000-series/amd-ryzen-7-pro-3700u.html	2026-12-21	1
+AMD	PRO 3900	3100	4300	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 4355G	3800	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 4355GE	3500	4000	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 4655G	3700	4200	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 4655GE	3300	4200	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 5355G	4000	4200	https://www.amd.com/en/products/processors/desktops/ryzen-pro/5000-series/amd-ryzen-3-pro-5355g.html	2026-12-21	1
+AMD	PRO 5355GE	3600	4200	https://www.amd.com/en/products/processors/desktops/ryzen-pro/5000-series/amd-ryzen-3-pro-5355ge.html	2026-12-21	1
+AMD	PRO 5655G	3900	4400	https://www.amd.com/en/products/processors/desktops/ryzen-pro/5000-series/amd-ryzen-5-pro-5655g.html	2026-12-21	1
+AMD	PRO 5655GE	3400	4400	https://www.amd.com/en/products/processors/desktops/ryzen-pro/5000-series/amd-ryzen-5-pro-5655ge.html	2026-12-21	1
+AMD	PRO 5755G	3800	4600	https://www.amd.com/en/products/processors/desktops/ryzen-pro/5000-series/amd-ryzen-7-pro-5755g.html	2026-12-21	1
+AMD	PRO 5755GE	3200	4600	https://www.amd.com/en/products/processors/desktops/ryzen-pro/5000-series/amd-ryzen-7-pro-5755ge.html	2026-12-21	1
+AMD	PRO 6860Z	2700	4750	https://www.amd.com/en/products/specifications/processors.html	2026-12-21	1
+AMD	PRO 7330U	2300	4300	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-3-pro-7330u.html	2026-12-21	1
+AMD	PRO 7335U	3000	4300	https://www.amd.com/en/products/processors/laptop/ryzen-pro/7000-series/amd-ryzen-3-pro-7335u.html	2026-12-21	1
+AMD	PRO 7445	3300	4300	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7445.html	2026-12-21	1
+AMD	PRO 7530U	2000	4500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7530u.html	2026-12-21	1
+AMD	PRO 7535U	2900	4550	https://www.amd.com/en/products/processors/laptop/ryzen-pro/7000-series/amd-ryzen-5-pro-7535u.html	2026-12-21	1
+AMD	PRO 7545U	3200	4900	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7545u.html	2026-12-21	1
+AMD	PRO 7730U	2000	4500	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-7-pro-7730u.html	2026-12-21	1
+AMD	PRO 7735U	2700	4750	https://www.amd.com/en/products/processors/laptop/ryzen-pro/7000-series/amd-ryzen-7-pro-7735u.html	2026-12-21	1
+AMD	PRO 8295GE	3400	4800	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-3-pro-8295ge.html	2026-12-21	1
+AMD	PRO 8305G	3400	4900	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-3-pro-8305g.html	2026-12-21	1
+AMD	PRO 8305GE	3500	4900	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-3-pro-8305ge.html	2026-12-21	1
+AMD	PRO 8495G	3400	4900	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8495g.html	2026-12-21	1
+AMD	PRO 8495GE	3300	4900	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8495ge.html	2026-12-21	1
+AMD	PRO 8505G	3500	5000	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8505g.html	2026-12-21	1
+AMD	PRO 8505GE	3400	5000	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8505ge.html	2026-12-21	1
+AMD	PRO 8595G	4200	4900	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8595g.html	2026-12-21	1
+AMD	PRO 8605G	4300	5000	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8605g.html	2026-12-21	1
+AMD	PRO 8605GE	3900	5000	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-5-pro-8605ge.html	2026-12-21	1
+AMD	PRO 8695G	4100	5000	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-7-pro-8695g.html	2026-12-21	1
+AMD	PRO 8695GE	3500	5000	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-7-pro-8695ge.html	2026-12-21	1
+AMD	PRO 8705G	4200	5100	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-7-pro-8705g.html	2026-12-21	1
+AMD	PRO 8705GE	3600	5100	https://www.amd.com/en/products/processors/desktops/ryzen-pro/8000-series/amd-ryzen-7-pro-8705ge.html	2026-12-21	1
+AMD	PRO 9655	3900	5400	https://www.amd.com/en/products/processors/desktops/ryzen-pro/9000-series/amd-ryzen-5-pro-9655.html	2026-12-21	1
+AMD	PRO 9755	3800	5400	https://www.amd.com/en/products/processors/desktops/ryzen-pro/9000-series/amd-ryzen-7-pro-9755.html	2026-12-21	1
+AMD	PRO 9755X3D	4700	5200	https://www.amd.com/en/products/processors/desktops/ryzen-pro/9000-series/amd-ryzen-7-pro-9755x3d.html	2026-12-21	1
+AMD	PRO 9955	3400	5400	https://www.amd.com/en/products/processors/desktops/ryzen-pro/9000-series/amd-ryzen-9-pro-9955.html	2026-12-21	1
+AMD	PRO 9965	4300	5500	https://www.amd.com/en/products/processors/desktops/ryzen-pro/9000-series/amd-ryzen-9-pro-9965.html	2026-12-21	1
+AMD	PRO 9965X3D	4300	5500	https://www.amd.com/en/products/processors/desktops/ryzen-pro/9000-series/amd-ryzen-9-pro-9965x3d.html	2026-12-21	1
+AMD	RYZEN AI 5 430	2000	4500	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-5-430.html	2026-12-21	1
+AMD	RYZEN AI 5 435	2000	4500	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-5-435.html	2026-12-21	1
+AMD	RYZEN AI 5 435G	2000	4500	https://www.amd.com/en/products/processors/desktops/ryzen/ai-400-series/amd-ryzen-ai-5-435g.html	2026-12-21	1
+AMD	RYZEN AI 5 435GE	2000	4500	https://www.amd.com/en/products/processors/desktops/ryzen/ai-400-series/amd-ryzen-ai-5-435ge.html	2026-12-21	1
+AMD	RYZEN AI 5 440G	2000	4800	https://www.amd.com/en/products/processors/desktops/ryzen/ai-400-series/amd-ryzen-ai-5-440g.html	2026-12-21	1
+AMD	RYZEN AI 5 440GE	2000	4800	https://www.amd.com/en/products/processors/desktops/ryzen/ai-400-series/amd-ryzen-ai-5-440ge.html	2026-12-21	1
+AMD	RYZEN AI 5 PRO 435	2000	4500	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-400-series/amd-ryzen-ai-5-pro-435.html	2026-12-21	1
+AMD	RYZEN AI 5 PRO 435G	2000	4500	https://www.amd.com/en/products/processors/desktops/ryzen-pro/ai-400-series/amd-ryzen-ai-5-pro-435g.html	2026-12-21	1
+AMD	RYZEN AI 5 PRO 435GE	2000	4500	https://www.amd.com/en/products/processors/desktops/ryzen-pro/ai-400-series/amd-ryzen-ai-5-pro-435ge.html	2026-12-21	1
+AMD	RYZEN AI 5 PRO 440	2000	4800	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-400-series/amd-ryzen-ai-5-pro-440.html	2026-12-21	1
+AMD	RYZEN AI 5 PRO 440G	2000	4800	https://www.amd.com/en/products/processors/desktops/ryzen-pro/ai-400-series/amd-ryzen-ai-5-pro-440g.html	2026-12-21	1
+AMD	RYZEN AI 5 PRO 440GE	2000	4800	https://www.amd.com/en/products/processors/desktops/ryzen-pro/ai-400-series/amd-ryzen-ai-5-pro-440ge.html	2026-12-21	1
+AMD	RYZEN AI 7 345	2000	4600	https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-7-345.html	2026-12-21	1
+AMD	RYZEN AI 7 445	2000	4600	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-7-445.html	2026-12-21	1
+AMD	RYZEN AI 7 450	2000	5100	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-7-450.html	2026-12-21	1
+AMD	RYZEN AI 7 450G	2000	5100	https://www.amd.com/en/products/processors/desktops/ryzen/ai-400-series/amd-ryzen-ai-7-450g.html	2026-12-21	1
+AMD	RYZEN AI 7 450GE	2000	5100	https://www.amd.com/en/products/processors/desktops/ryzen/ai-400-series/amd-ryzen-ai-7-450ge.html	2026-12-21	1
+AMD	RYZEN AI 7 PRO 450	2000	5100	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-400-series/amd-ryzen-ai-7-pro-450.html	2026-12-21	1
+AMD	RYZEN AI 7 PRO 450G	2000	5100	https://www.amd.com/en/products/processors/desktops/ryzen-pro/ai-400-series/amd-ryzen-ai-7-pro-450g.html	2026-12-21	1
+AMD	RYZEN AI 7 PRO 450GE	2000	5100	https://www.amd.com/en/products/processors/desktops/ryzen-pro/ai-400-series/amd-ryzen-ai-7-pro-450ge.html	2026-12-21	1
+AMD	RYZEN AI 9 465	2000	5000	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-9-465.html	2026-12-21	1
+AMD	RYZEN AI 9 HX 470	2000	5200	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-9-hx-470.html	2026-12-21	1
+AMD	RYZEN AI 9 HX 475	2000	5200	https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-9-hx-475.html	2026-12-21	1
+AMD	RYZEN AI 9 HX PRO 470	2000	5200	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-400-series/amd-ryzen-ai-9-hx-pro-470.html	2026-12-21	1
+AMD	RYZEN AI 9 HX PRO 475	2000	5200	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-400-series/amd-ryzen-ai-9-hx-pro-475.html	2026-12-21	1
+AMD	RYZEN AI 9 PRO 465	2000	5000	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-400-series/amd-ryzen-ai-9-pro-465.html	2026-12-21	1
+AMD	RYZEN AI MAX PRO 485	3600	5000	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-pro-485.html	2026-12-21	1
+AMD	RYZEN AI MAX PRO 490	3200	5000	https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-pro-490.html	2026-12-21	1
+AMD	THREADRIPPER 1900X	3800	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-1000-series/amd-ryzen-threadripper-1900x.html	2026-12-21	1
+AMD	THREADRIPPER 1920X	3500	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-1000-series/amd-ryzen-threadripper-1920x.html	2026-12-21	1
+AMD	THREADRIPPER 1950X	3400	4000	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-1000-series/amd-ryzen-threadripper-1950x.html	2026-12-21	1
+AMD	THREADRIPPER 2920X	3500	4300	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-2000-series/amd-ryzen-threadripper-2920x.html	2026-12-21	1
+AMD	THREADRIPPER 2950X	3500	4400	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-2000-series/amd-ryzen-threadripper-2950x.html	2026-12-21	1
+AMD	THREADRIPPER 2970WX	3000	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-2000-series/amd-ryzen-threadripper-2970wx.html	2026-12-21	1
+AMD	THREADRIPPER 2990WX	3000	4200	https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-2000-series/amd-ryzen-threadripper-2990wx.html	2026-12-21	1
+Intel	ULTRA 5 225T	2500	4900	https://www.intel.com/content/www/us/en/products/sku/241870/intel-core-ultra-5-processor-225t-20m-cache-up-to-4-90-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 230F	3400	5000	https://www.intel.com/content/www/us/en/products/sku/241875/intel-core-ultra-5-processor-230f-24m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 235A	3400	5000	https://www.intel.com/content/www/us/en/products/sku/243758/intel-core-ultra-5-processor-235a-24m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 235TA	2200	5000	https://www.intel.com/content/www/us/en/products/sku/243757/intel-core-ultra-5-processor-235ta-24m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 235UA	2000	4900	https://www.intel.com/content/www/us/en/products/sku/243859/intel-core-ultra-5-processor-235ua-12m-cache-up-to-4-90-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 322	2500	4400	https://www.intel.com/content/www/us/en/products/sku/245716/intel-core-ultra-5-processor-322-12m-cache-up-to-4-40-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 325	2100	4500	https://www.intel.com/content/www/us/en/products/sku/245720/intel-core-ultra-5-processor-325-12m-cache-up-to-4-50-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 332	2500	4400	https://www.intel.com/content/www/us/en/products/sku/245718/intel-core-ultra-5-processor-332-12m-cache-up-to-4-40-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 335	2200	4600	https://www.intel.com/content/www/us/en/products/sku/245727/intel-core-ultra-5-processor-335-12m-cache-up-to-4-60-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 335RE	1900	4600	https://www.intel.com/content/www/us/en/products/sku/246182/intel-core-ultra-5-processor-335re-12m-cache-up-to-4-60-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 336H	1900	4600	https://www.intel.com/content/www/us/en/products/sku/245533/intel-core-ultra-5-processor-336h-18m-cache-up-to-4-60-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 336HRE	1900	4600	https://www.intel.com/content/www/us/en/products/sku/246181/intel-core-ultra-5-processor-336hre-18m-cache-up-to-4-60-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 5 338H	1900	4700	https://www.intel.com/content/www/us/en/products/sku/245531/intel-core-ultra-5-processor-338h-18m-cache-up-to-4-70-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 270HX PLUS	2400	5300	https://www.intel.com/content/www/us/en/products/sku/245961/intel-core-ultra-7-processor-270hx-plus-30m-cache-up-to-5-30-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 355	2300	4700	https://www.intel.com/content/www/us/en/products/sku/245722/intel-core-ultra-7-processor-355-12m-cache-up-to-4-70-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 356H	1900	4700	https://www.intel.com/content/www/us/en/products/sku/245532/intel-core-ultra-7-processor-356h-18m-cache-up-to-4-70-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 365	2400	4800	https://www.intel.com/content/www/us/en/products/sku/245713/intel-core-ultra-7-processor-365-12m-cache-up-to-4-80-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 365RE	2400	4800	https://www.intel.com/content/www/us/en/products/sku/246180/intel-core-ultra-7-processor-365re-12m-cache-up-to-4-80-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 366H	2000	4800	https://www.intel.com/content/www/us/en/products/sku/245530/intel-core-ultra-7-processor-366h-18m-cache-up-to-4-80-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 7 366HRE	2000	4800	https://www.intel.com/content/www/us/en/products/sku/246184/intel-core-ultra-7-processor-366hre-18m-cache-up-to-4-80-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 9 290HX PLUS	2700	5500	https://www.intel.com/content/www/us/en/products/sku/245960/intel-core-ultra-9-processor-290hx-plus-36m-cache-up-to-5-50-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA 9 386H	2100	4900	https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA X7 358H	1900	4800	https://www.intel.com/content/www/us/en/products/sku/245527/intel-core-ultra-x7-processor-358h-18m-cache-up-to-4-80-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA X7 358HR	1900	4800	https://www.intel.com/content/www/us/en/products/sku/245998/intel-core-ultra-x7-processor-358hr-18m-cache-up-to-4-80-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA X7 368H	2000	5000	https://www.intel.com/content/www/us/en/products/sku/245523/intel-core-ultra-x7-processor-368h-18m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA X9 378H	2000	5000	https://www.intel.com/content/www/us/en/products/sku/246128/intel-core-ultra-x9-processor-378h-18m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
+Intel	ULTRA X9 388H	2100	5100	https://www.intel.com/content/www/us/en/products/sku/245526/intel-core-ultra-x9-processor-388h-18m-cache-up-to-5-10-ghz/specifications.html	2026-12-21	1
