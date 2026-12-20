@@ -820,3 +820,44 @@ Intel	ULTRA X7 358HR	1900	4800	https://www.intel.com/content/www/us/en/products/
 Intel	ULTRA X7 368H	2000	5000	https://www.intel.com/content/www/us/en/products/sku/245523/intel-core-ultra-x7-processor-368h-18m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
 Intel	ULTRA X9 378H	2000	5000	https://www.intel.com/content/www/us/en/products/sku/246128/intel-core-ultra-x9-processor-378h-18m-cache-up-to-5-00-ghz/specifications.html	2026-12-21	1
 Intel	ULTRA X9 388H	2100	5100	https://www.intel.com/content/www/us/en/products/sku/245526/intel-core-ultra-x9-processor-388h-18m-cache-up-to-5-10-ghz/specifications.html	2026-12-21	1
+AMD	RYZEN 3 110	3000	4300	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-3-110.html	2026-12-21	1
+AMD	RYZEN 3 205	2800	4600	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-3-205.html	2026-12-21	1
+AMD	RYZEN 3 210	3000	4700	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-3-210.html	2026-12-21	1
+AMD	RYZEN 3 30	2400	4100	https://www.amd.com/en/products/processors/laptop/ryzen/10-series/amd-ryzen-3-30.html	2026-12-21	1
+AMD	RYZEN 3 PRO 205	2800	4600	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-3-pro-205.html	2026-12-21	1
+AMD	RYZEN 3 PRO 210	3000	4700	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-3-pro-210.html	2026-12-21	1
+AMD	RYZEN 5 125	2800	4500	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-7-125.html	2026-12-21	1
+AMD	RYZEN 5 126	2800	4600	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-5-126.html	2026-12-21	1
+AMD	RYZEN 5 130	2900	4550	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-5-130.html	2026-12-21	1
+AMD	RYZEN 5 150	3300	4550	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-5-150.html	2026-12-21	1
+AMD	RYZEN 5 216	2900	4700	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-5-216.html	2026-12-21	1
+AMD	RYZEN 5 220	3200	4900	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-5-220.html	2026-12-21	1
+AMD	RYZEN 5 224	3300	4800	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-5-224.html	2026-12-21	1
+AMD	RYZEN 5 225	4100	4800	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-5-225.html	2026-12-21	1
+AMD	RYZEN 5 230	3500	4900	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-5-230.html	2026-12-21	1
+AMD	RYZEN 5 240	4300	5000	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-5-240.html	2026-12-21	1
+AMD	RYZEN 5 40	2800	4300	https://www.amd.com/en/products/processors/laptop/ryzen/10-series/amd-ryzen-5-40.html	2026-12-21	1
+AMD	RYZEN 5 439	2000	4600	https://www.amd.com/en/products/processors/laptop/ryzen/400-series/amd-ryzen-5-439.html	2026-12-21	1
+AMD	RYZEN 5 PRO 215	3200	4700	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-5-pro-215.html	2026-12-21	1
+AMD	RYZEN 5 PRO 216	2900	4700	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-5-pro-216.html	2026-12-21	1
+AMD	RYZEN 5 PRO 220	3200	4900	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-5-pro-220.html	2026-12-21	1
+AMD	RYZEN 5 PRO 224	3300	4800	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-5-pro-224.html	2026-12-21	1
+AMD	RYZEN 5 PRO 225	3300	4800	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-5-pro-225.html	2026-12-21	1
+AMD	RYZEN 5 PRO 230	3500	4900	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-5-pro-230.html	2026-12-21	1
+AMD	RYZEN 7 155	3000	4700	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-7-155.html	2026-12-21	1
+AMD	RYZEN 7 156	2900	4700	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-7-156.html	2026-12-21	1
+AMD	RYZEN 7 160	2700	4750	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-7-160.html	2026-12-21	1
+AMD	RYZEN 7 165	3300	4700	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-7-165.html	2026-12-21	1
+AMD	RYZEN 7 170	3200	4750	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-7-170.html	2026-12-21	1
+AMD	RYZEN 7 217	3000	4800	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-7-217.html	2026-12-21	1
+AMD	RYZEN 7 249	3100	4900	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-7-249.html	2026-12-21	1
+AMD	RYZEN 7 250	3300	5100	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-7-250.html	2026-12-21	1
+AMD	RYZEN 7 253	3600	4900	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-7-253.html	2026-12-21	1
+AMD	RYZEN 7 260	3800	5100	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-7-260.html	2026-12-21	1
+AMD	RYZEN 7 449	2000	5000	https://www.amd.com/en/products/processors/laptop/ryzen/400-series/amd-ryzen-7-449.html	2026-12-21	1
+AMD	RYZEN 7 PRO 217	3000	4800	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-7-pro-217.html	2026-12-21	1
+AMD	RYZEN 7 PRO 249	3100	4900	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-7-pro-249.html	2026-12-21	1
+AMD	RYZEN 7 PRO 250	3300	5100	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-7-pro-250.html	2026-12-21	1
+AMD	RYZEN 7 PRO 253	3600	4900	https://www.amd.com/en/products/processors/laptop/ryzen-pro/200-series/amd-ryzen-7-pro-253.html	2026-12-21	1
+AMD	RYZEN 9 180	3600	4900	https://www.amd.com/en/products/processors/laptop/ryzen/100-series/amd-ryzen-9-180.html	2026-12-21	1
+AMD	RYZEN 9 270	4000	5200	https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-9-270.html	2026-12-21	1
