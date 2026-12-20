@@ -1,4 +1,10 @@
-# CoreFlow Extrem  
+# CoreFlow Extreme
+
+[English README](README_EN.md)
+
+# CoreFlow Extreme
+
+[English README](README_EN.md)
 
 ## CoreFlow Extremeは、日本で開発したWindows 11（x64）用のCPU調整アプリです。  
 
