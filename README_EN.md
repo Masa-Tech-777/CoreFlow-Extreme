@@ -1,9 +1,5 @@
 # CoreFlow Extreme
 
-**Free for five days (120 hours) from first launch.** When the trial expires, Extreme stops CPU control and restores the original power plan. Purchase information and license registration remain available.
-
-## Changes in v2.7.19
-
 The free trial now lasts five days from first launch. The deadline stays in effect while the app is closed.
 
 ## Features
