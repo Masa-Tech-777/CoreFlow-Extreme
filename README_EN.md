@@ -1,11 +1,5 @@
 # CoreFlow Extreme
 
-[日本語版 README](README.md)
-
-**v2.7.20**
-
-Developed in Japan for Windows 11 (x64), CoreFlow Extreme lets you choose how your CPU responds when plugged in or on battery. For example, you can keep more headroom for work at your desk and try a lower frequency cap for watching videos on battery. Settings, help buttons, confirmation dialogs and the user guide are available in Japanese and English. Monitor follows the language selected in the main app.
-
 **Free for five days (120 hours) from first launch.** When the trial expires, Extreme stops CPU control and restores the original power plan. Purchase information and license registration remain available.
 
 ## Changes in v2.7.19
