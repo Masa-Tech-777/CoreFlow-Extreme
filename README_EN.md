@@ -79,7 +79,7 @@ The ZIP includes the main app, the `LiveMonitor` folder, Japanese and English us
 The free trial lasts five days (120 hours) from first launch, including time when Extreme is closed. If you upgrade from an older version, the new trial starts once when you first open the five-day trial version. At expiration, Extreme ends CPU control and restores the original power plan. You can still open BOOTH and register your license key.
 
 [Purchase on BOOTH](https://masatech.booth.pm/)
-For support or to request a license reissue for the Astra series, please contact masatech.dev.apps@gmail.com.
+For support or to request a license reissue for the Astra series, please contact masatech.dev.lab@gmail.com.
 
 Developed by MasaTech / Itachi, Spica, and Mahiru
 [Developer blog](https://masatech.hatenablog.jp/)
