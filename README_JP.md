@@ -91,4 +91,5 @@ CPU温度を表示するには、Monitorの温度欄にある［PawnIOの導入�
 
 開発　MasaTech / イタチ・Spica・Mahiru
 [開発ブログ](https://masatech.hatenablog.jp/)
-[BOOTH – MasaTech](https://masatech.booth.pm/)
+[BOOTH – MasaTech](https://mech.booth.pm/asat)  
+[お問い合わせ](masatech.dev.lab@gmail.com)
