@@ -89,7 +89,7 @@ CPU温度を表示するには、Monitorの温度欄にある［PawnIOの導入�
 [BOOTHの購入ページ](https://masatech.booth.pm/)
 サポートやCoreFlowシリーズのライセンス再発行については、(masatech.dev.lab@gmail.com)へご連絡ください。
 
-開発　MasaTech / イタチ・Spica・Mahiru
-[開発ブログ] (https://masatech.hatenablog.jp/)
+開発　MasaTech / イタチ・Spica・Mahiru  
+[開発ブログ] (https://masatech.hatenablog.jp/)  
 [BOOTH – MasaTech] (https://mech.booth.pm/asat)  
-[お問い合わせ]( masatech.dev.lab@gmail.com)
+[お問い合わせ] (masatech.dev.lab@gmail.com)
